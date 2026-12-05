@@ -28,6 +28,7 @@ The collected images and data can help farmers identify potential problem areas,
 
 10.Data Augmentation
 -----
-#Project Images 
+#Project Images
+
 <img src="image/drone_image.png" alt="Overall Project" width="600">
 
