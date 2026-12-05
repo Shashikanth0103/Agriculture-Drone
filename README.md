@@ -29,4 +29,5 @@ The collected images and data can help farmers identify potential problem areas,
 10.Data Augmentation
 -----
 #Project Images 
-((Over all project)) https://github.com/Shashikanth0103/Agriculture-Drone/blob/main/image/drone_image.png
+<img src="image/drone_image.png" alt="Overall Project" width="600">
+
