@@ -1,12 +1,12 @@
-#Agriculture Drone -- Smart Farming
+<h1>Agriculture Drone -- Smart Farming</h1>
 
-Project Overview 
----
+<h2>Project Overview</h2>
+
 The Agriculture Drone project explores the use of a lightweight, remotely controlled or autonomous aerial vehicle to support agricultural field monitoring. Equipped with digital imaging and sensing capabilities, the drone is intended to collect information about crop conditions and the surrounding farm environment through aerial surveys.
-
 The collected images and data can help farmers identify potential problem areas, monitor crop growth over time, and make better-informed decisions about farm management.
+
 ----
-#Hardware and software Used
+<h2>Hardware and software Used</h2>
 
 1.Quadcopter Frame – Drone body structure
 
@@ -27,8 +27,11 @@ The collected images and data can help farmers identify potential problem areas,
 9.Regularization
 
 10.Data Augmentation
------
-#Project Images
 
+-----
+<h2>Project Images</h2>
+<h2>Prototype over  all conections and working </h2>
+<img src="image/drone_image.png" alt="Overall Project" width="600">
+<h2>Block Diagram</h>
 <img src="image/drone_image.png" alt="Overall Project" width="600">
 
