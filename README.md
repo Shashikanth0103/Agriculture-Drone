@@ -33,7 +33,8 @@ The collected images and data can help farmers identify potential problem areas,
 <h2>Prototype over  all conections and working </h2>
 <img src="image/drone_image.png" alt="Overall Project" width="600">
 
+---
 <h2>Block Diagram</h>
 
-<img src="image/drone_image.png" alt="Overall Project" width="600">
+<img src="image/6f7cc787-d196-4f17-8510-64ebe8bbb905.png" alt="Overall Project" width="600">
 
