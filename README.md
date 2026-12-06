@@ -35,13 +35,13 @@ The collected images and data can help farmers identify potential problem areas,
 
 ---
 <h2>Block diagram </h2>
-<img src="image/6f7cc787-d196-4f17-8510-64ebe8bbb905.png" alt="Overall Project" width="605">
+<img src="image/6f7cc787-d196-4f17-8510-64ebe8bbb905.png" alt="Block diagram="605">
 ---
 <h2>image reciving process</h2>
 
-<img src="image/reciver_image" alt="Overall Project" width="600">
+<img src="image/reciver_image.png" alt="image reciving process" width="600">
 ---
 <h2>Prototype</h2>
-<img src="image/Prototype_drone.jpeg" alt="Overall Project" width="600">
+<img src="image/Prototype_drone.jpeg" alt="Prototype" width="600">
 
 
