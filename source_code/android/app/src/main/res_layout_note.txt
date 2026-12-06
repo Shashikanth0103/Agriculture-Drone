@@ -1,0 +1,12 @@
+Create this layout at:
+app/src/main/res/layout/activity_main.xml
+
+Required view IDs:
+- statusText (TextView)
+- locationText (TextView)
+- resultText (TextView)
+- locationButton (Button)
+- medicineButton (Button)
+
+The Java code uses these IDs. Add AppCompat and AndroidX dependencies
+through your Android Studio project's Gradle files.
